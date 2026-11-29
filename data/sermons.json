@@ -1,8 +1,33 @@
 {
- "updated": "2026-11-27T23:10:53Z",
+ "updated": "2026-11-29T13:42:23Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 695,
+ "count": 697,
  "items": [
+  {
+   "id": "Cy2j3RLuiVw",
+   "title": "반석위에세우신교회 주일2부예배 (20261129)",
+   "display": "주일2부예배",
+   "sermonTitle": "",
+   "preacher": "",
+   "scripture": "",
+   "date": "2026-11-29",
+   "category": "주일예배",
+   "duration": 4848,
+   "live": false
+  },
+  {
+   "id": "5NZP8c8VY4c",
+   "title": "11월 29일 주일설교 (서대일목사)",
+   "display": "주일설교",
+   "sermonTitle": "그가 오시다",
+   "preacher": "서대일 목사",
+   "scripture": "요4:3-9",
+   "date": "2026-11-29",
+   "category": "주일설교",
+   "duration": 1525,
+   "live": false,
+   "descChecked": true
+  },
   {
    "id": "YontLNAMdaE",
    "title": "반석위에세우신교회 주일2부예배 (20261122)",
