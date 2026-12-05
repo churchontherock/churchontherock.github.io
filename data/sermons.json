@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T22:18:03Z",
+ "updated": "2026-12-05T22:08:08Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 698,
+ "count": 699,
  "items": [
   {
    "id": "evYqrVHFmCI",
@@ -12,8 +12,21 @@
    "scripture": "",
    "date": "2026-12-04",
    "category": "금요기도회",
-   "duration": 3912,
+   "duration": 3902,
    "live": false
+  },
+  {
+   "id": "aO4hhABmGq4",
+   "title": "12월 4일 금요기도회설교 (서대일목사)",
+   "display": "금요기도회설교",
+   "sermonTitle": "참된 회개의 기적 1",
+   "preacher": "서대일 목사",
+   "scripture": "",
+   "date": "2026-12-04",
+   "category": "금요설교",
+   "duration": 1526,
+   "live": false,
+   "descChecked": true
   },
   {
    "id": "Cy2j3RLuiVw",
