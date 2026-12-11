@@ -1,20 +1,8 @@
 {
- "updated": "2026-12-06T13:51:18Z",
+ "updated": "2026-12-11T07:26:40Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 700,
+ "count": 699,
  "items": [
-  {
-   "id": "2CiXZgDVTW4",
-   "title": "반석위에세우신교회 주일2부예배 (20261206)",
-   "display": "주일2부예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2026-12-06",
-   "category": "주일예배",
-   "duration": null,
-   "live": false
-  },
   {
    "id": "evYqrVHFmCI",
    "title": "반석위에세우신교회 금요기도회 (20261204)",
@@ -31,14 +19,13 @@
    "id": "aO4hhABmGq4",
    "title": "12월 4일 금요기도회설교 (서대일목사)",
    "display": "금요기도회설교",
-   "sermonTitle": "참된 회개의 기적 1",
+   "sermonTitle": "",
    "preacher": "서대일 목사",
    "scripture": "",
    "date": "2026-12-04",
    "category": "금요설교",
    "duration": 1526,
-   "live": false,
-   "descChecked": true
+   "live": false
   },
   {
    "id": "Cy2j3RLuiVw",
