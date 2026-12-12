@@ -1,8 +1,20 @@
 {
- "updated": "2026-12-11T07:26:40Z",
+ "updated": "2026-12-12T07:23:16Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 699,
+ "count": 701,
  "items": [
+  {
+   "id": "2CiXZgDVTW4",
+   "title": "반석위에세우신교회 금요기도회 (20261211)",
+   "display": "금요기도회",
+   "sermonTitle": "",
+   "preacher": "",
+   "scripture": "",
+   "date": "2026-12-11",
+   "category": "금요기도회",
+   "duration": 3598,
+   "live": false
+  },
   {
    "id": "evYqrVHFmCI",
    "title": "반석위에세우신교회 금요기도회 (20261204)",
@@ -8421,6 +8433,18 @@
    "date": "2020-06-13",
    "category": "성경공부",
    "duration": 2410,
+   "live": false
+  },
+  {
+   "id": "h7ggmc6-f7w",
+   "title": "12월 11일 금요기도회설교 (서대일목사)",
+   "display": "금요기도회설교",
+   "sermonTitle": "",
+   "preacher": "서대일 목사",
+   "scripture": "",
+   "date": "",
+   "category": "금요설교",
+   "duration": 1476,
    "live": false
   }
  ]
