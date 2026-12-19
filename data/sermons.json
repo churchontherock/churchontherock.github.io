@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-18T19:27:52Z",
+ "updated": "2026-12-19T18:59:42Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 705,
+ "count": 706,
  "items": [
+  {
+   "id": "yYcgUSoe4hs",
+   "title": "12월 18일 금요기도회설교 (서대일목사)",
+   "display": "금요기도회설교",
+   "sermonTitle": "하나님과의 친밀함 속으로",
+   "preacher": "서대일 목사",
+   "scripture": "",
+   "date": "2026-12-18",
+   "category": "금요설교",
+   "duration": 1589,
+   "live": false,
+   "descChecked": true
+  },
   {
    "id": "ZZLfTH_ASCc",
    "title": "반석위에세우신교회 금요기도회 (20261218)",
@@ -24,7 +37,7 @@
    "scripture": "",
    "date": "2026-12-18",
    "category": "금요기도회",
-   "duration": 4070,
+   "duration": 4063,
    "live": false
   },
   {
