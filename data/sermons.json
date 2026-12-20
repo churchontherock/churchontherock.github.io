@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T03:17:20Z",
+ "updated": "2026-12-20T10:20:57Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 706,
+ "count": 707,
  "items": [
   {
    "id": "ZZLfTH_ASCc",
@@ -14,6 +14,19 @@
    "category": "주일예배",
    "duration": 4855,
    "live": false
+  },
+  {
+   "id": "O_illH6V-fA",
+   "title": "12월 20일 주일설교 (서대일목사)",
+   "display": "주일설교",
+   "sermonTitle": "내가 그라",
+   "preacher": "서대일 목사",
+   "scripture": "요4:25-38",
+   "date": "2026-12-20",
+   "category": "주일설교",
+   "duration": 1593,
+   "live": false,
+   "descChecked": true
   },
   {
    "id": "yYcgUSoe4hs",
