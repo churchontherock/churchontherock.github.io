@@ -52,6 +52,7 @@ def serve(port):
 def json_ld(church):
     """구글 등에 '이 사이트는 이 교회다'를 알려 주는 구조화 데이터. 띄어 쓴 이름도 함께."""
     c = church.get("contact", {})
+    site = church.get("siteUrl", "https://www.cotr.kr").rstrip("/")  # 이미지 주소는 절대경로여야 구글이 읽는다
     data = {
         "@context": "https://schema.org",
         "@type": "Church",
@@ -61,6 +62,9 @@ def json_ld(church):
         "telephone": c.get("phone", ""),
         "address": {"@type": "PostalAddress", "streetAddress": c.get("address", ""), "addressCountry": "KR"},
         "sameAs": [church.get("youtube", {}).get("channelUrl", "")],
+        # 구글 검색결과 오른쪽 사진 후보: 정사각형을 먼저(구글 칸이 정사각형에 가까움), 가로형은 카톡용 원본
+        "image": [site + "/assets/img/og-image-square.jpg", site + "/assets/img/og-image.jpg"],
+        "logo": site + "/assets/img/og-image-square.jpg",
     }
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
 
