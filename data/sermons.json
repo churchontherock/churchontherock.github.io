@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:00:29Z",
+ "updated": "2026-12-22T20:39:55Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
  "count": 707,
  "items": [
@@ -8011,7 +8011,8 @@
    "date": "2020-10-04",
    "category": "주일설교",
    "duration": 2589,
-   "live": false
+   "live": false,
+   "descChecked": true
   },
   {
    "id": "7fi3k9kcEo8",
