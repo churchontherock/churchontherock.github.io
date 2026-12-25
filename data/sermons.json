@@ -1,8 +1,45 @@
 {
- "updated": "2026-12-22T20:39:55Z",
+ "updated": "2026-12-25T20:23:26Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 707,
+ "count": 710,
  "items": [
+  {
+   "id": "x-bRjJYzkog",
+   "title": "반석위에세우신교회 성탄찬양예배 (20261225)",
+   "display": "성탄찬양예배",
+   "sermonTitle": "",
+   "preacher": "",
+   "scripture": "",
+   "date": "2026-12-25",
+   "category": "주일예배",
+   "duration": null,
+   "live": false
+  },
+  {
+   "id": "V35LQHXhK24",
+   "title": "반석위에세우신교회 성탄찬양예배 (20261225)",
+   "display": "성탄찬양예배",
+   "sermonTitle": "",
+   "preacher": "",
+   "scripture": "",
+   "date": "2026-12-25",
+   "category": "주일예배",
+   "duration": 4154,
+   "live": false
+  },
+  {
+   "id": "AfFHJeu1r5M",
+   "title": "12월 25일 성탄절설교 (서대일목사)",
+   "display": "성탄절설교",
+   "sermonTitle": "그를 만나다",
+   "preacher": "서대일 목사",
+   "scripture": "요4:39-42",
+   "date": "2026-12-25",
+   "category": "주일설교",
+   "duration": 1391,
+   "live": false,
+   "descChecked": true
+  },
   {
    "id": "ZZLfTH_ASCc",
    "title": "반석위에세우신교회 주일2부예배 (20261220)",
