@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T11:23:15Z",
+ "updated": "2026-12-27T19:23:31Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 711,
+ "count": 682,
  "items": [
   {
    "id": "x-bRjJYzkog",
@@ -12,7 +12,7 @@
    "scripture": "",
    "date": "2026-12-27",
    "category": "주일예배",
-   "duration": 4581,
+   "duration": 4582,
    "live": false
   },
   {
@@ -4943,18 +4943,6 @@
    "live": false
   },
   {
-   "id": "cTk53BxmLj4",
-   "title": "반석위에세우신교회 금요기도회 (20230127)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2023-01-27",
-   "category": "금요기도회",
-   "duration": 4111,
-   "live": false
-  },
-  {
    "id": "X99762KUffc",
    "title": "반석위에세우신교회 20230122 주일예배 설교 | 서대일 목사 - \"십 배나 나은 줄을 아니라\"",
    "display": "주일예배 설교",
@@ -4964,30 +4952,6 @@
    "date": "2023-01-22",
    "category": "주일설교",
    "duration": 1798,
-   "live": false
-  },
-  {
-   "id": "Oa20vERHyPQ",
-   "title": "반석위에세우신교회 주일 2부 예배 (20230122)",
-   "display": "주일 2부 예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2023-01-22",
-   "category": "주일예배",
-   "duration": 4023,
-   "live": false
-  },
-  {
-   "id": "AHwnVmj01Dg",
-   "title": "반석위에세우신교회 금요기도회 (20230120)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2023-01-20",
-   "category": "금요기도회",
-   "duration": 3962,
    "live": false
   },
   {
@@ -5004,18 +4968,6 @@
    "descChecked": true
   },
   {
-   "id": "D8DDMrauulw",
-   "title": "반석위에세우신교회 주일 2부 예배 (20230115)",
-   "display": "주일 2부 예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2023-01-15",
-   "category": "주일예배",
-   "duration": 4560,
-   "live": false
-  },
-  {
    "id": "PM-fKgPRVJw",
    "title": "반석위에세우신교회 20230108 주일예배 설교 | 서대일 목사 - \"은총의 사람 프로젝트\"",
    "display": "주일예배 설교",
@@ -5025,30 +4977,6 @@
    "date": "2023-01-08",
    "category": "주일설교",
    "duration": 2044,
-   "live": false
-  },
-  {
-   "id": "IHUccPgSK_8",
-   "title": "반석위에세우신교회 주일 2부 예배 (20230108)",
-   "display": "주일 2부 예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2023-01-08",
-   "category": "주일예배",
-   "duration": 4285,
-   "live": false
-  },
-  {
-   "id": "uN7qfDgD_8o",
-   "title": "반석위에세우신교회 금요기도회 (20230106)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2023-01-06",
-   "category": "금요기도회",
-   "duration": 4340,
    "live": false
   },
   {
@@ -5065,150 +4993,6 @@
    "descChecked": true
   },
   {
-   "id": "EAr3Y2j4nSQ",
-   "title": "반석위에세우신교회 주일 2부 예배  (20230101)",
-   "display": "주일 2부 예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2023-01-01",
-   "category": "주일예배",
-   "duration": 5012,
-   "live": false
-  },
-  {
-   "id": "HiN37rbnddE",
-   "title": "반석위에세우신교회 송구영신금요기도회 (20221230)",
-   "display": "송구영신금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-30",
-   "category": "금요기도회",
-   "duration": 3875,
-   "live": false
-  },
-  {
-   "id": "HjTz89vJgjI",
-   "title": "반석위에세우신교회 성탄절예배 (20221225)",
-   "display": "성탄절예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-25",
-   "category": "주일예배",
-   "duration": 5698,
-   "live": false
-  },
-  {
-   "id": "MliCaS7wW8E",
-   "title": "반석위에세우신교회 금요기도회 (20221223)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-23",
-   "category": "금요기도회",
-   "duration": 4260,
-   "live": false
-  },
-  {
-   "id": "Nsw0Z4r3-_4",
-   "title": "반석위에세우신교회 대림절넷째주일 2부예배 (20221218)",
-   "display": "대림절넷째주일 2부예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-18",
-   "category": "주일예배",
-   "duration": 4202,
-   "live": false
-  },
-  {
-   "id": "-JVVQzzv8Xk",
-   "title": "반석위에세우신교회 금요기도회 (20221216)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-16",
-   "category": "금요기도회",
-   "duration": 4331,
-   "live": false
-  },
-  {
-   "id": "eta_knkctsU",
-   "title": "반석위에세우신교회 대림절 셋째주일 2부예배 (20221211)",
-   "display": "대림절 셋째주일 2부예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-11",
-   "category": "주일예배",
-   "duration": 4130,
-   "live": false
-  },
-  {
-   "id": "9zH047nsEkc",
-   "title": "반석위에세우신교회 금요기도회 (20221209)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-09",
-   "category": "금요기도회",
-   "duration": 4208,
-   "live": false
-  },
-  {
-   "id": "9NifSNcDKHk",
-   "title": "반석위에세우신교회 대림절 둘째 주일 2부 예배 (20221204)",
-   "display": "대림절 둘째 주일 2부 예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-04",
-   "category": "주일예배",
-   "duration": 4288,
-   "live": false
-  },
-  {
-   "id": "W0LrIxt-PUc",
-   "title": "반석위에세우신교회 금요기도회 (20221202)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-12-02",
-   "category": "금요기도회",
-   "duration": 4159,
-   "live": false
-  },
-  {
-   "id": "8z3rNe_SAE4",
-   "title": "반석위에세우신교회 대림절 첫째 주일 2부 예배 (20221127)",
-   "display": "대림절 첫째 주일 2부 예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-11-27",
-   "category": "주일예배",
-   "duration": 4413,
-   "live": false
-  },
-  {
-   "id": "owNiy_VRbAI",
-   "title": "반석위에세우신교회 금요기도회 (20221125)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-11-25",
-   "category": "금요기도회",
-   "duration": 4566,
-   "live": false
-  },
-  {
    "id": "xaHqKy3mTp0",
    "title": "반석위에세우신교회 주일 2부 예배 (20221120)",
    "display": "주일 2부 예배",
@@ -5218,138 +5002,6 @@
    "date": "2022-11-20",
    "category": "주일예배",
    "duration": 4634,
-   "live": false
-  },
-  {
-   "id": "pZya__HKalA",
-   "title": "반석위에세우신교회 금요기도회 (20221118)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-11-18",
-   "category": "금요기도회",
-   "duration": 4221,
-   "live": false
-  },
-  {
-   "id": "R0YgM4ulOjE",
-   "title": "반석위에세우신교회 주일 2부 예배 (20221113)",
-   "display": "주일 2부 예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-11-13",
-   "category": "주일예배",
-   "duration": 4522,
-   "live": false
-  },
-  {
-   "id": "cHaoOuQNg6Q",
-   "title": "반석위에세우신교회 금요기도회 (20221111)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-11-11",
-   "category": "금요기도회",
-   "duration": 4565,
-   "live": false
-  },
-  {
-   "id": "egMU4hUZRZU",
-   "title": "반석위에세우신교회 추수감사예배 (20221106)",
-   "display": "추수감사예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-11-06",
-   "category": "주일예배",
-   "duration": 4907,
-   "live": false
-  },
-  {
-   "id": "S3fnf07BYtA",
-   "title": "반석위에세우신교회 금요기도회 (20221104)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-11-04",
-   "category": "금요기도회",
-   "duration": 4591,
-   "live": false
-  },
-  {
-   "id": "PMUajBBxACA",
-   "title": "반석위에세우신교회 주일 2부 예배 (20221030)",
-   "display": "주일 2부 예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-10-30",
-   "category": "주일예배",
-   "duration": 4605,
-   "live": false
-  },
-  {
-   "id": "3Z2bjoZxhKM",
-   "title": "반석위에세우신교회 금요기도회 (20221028)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-10-28",
-   "category": "금요기도회",
-   "duration": 4376,
-   "live": false
-  },
-  {
-   "id": "FuyS1VHSXY8",
-   "title": "반석위에세우신교회 주일2부예배 (20221023)",
-   "display": "주일2부예배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-10-23",
-   "category": "주일예배",
-   "duration": 4316,
-   "live": false
-  },
-  {
-   "id": "8jhzHGUNHhM",
-   "title": "반석위에세우신교회 금요기도회 (20221021)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-10-21",
-   "category": "금요기도회",
-   "duration": 4349,
-   "live": false
-  },
-  {
-   "id": "pRXrlYl6Y-s",
-   "title": "반석위에세우신교회 주일2부에배 (20221016)",
-   "display": "주일2부에배",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-10-16",
-   "category": "주일예배",
-   "duration": 4314,
-   "live": false
-  },
-  {
-   "id": "I5RE1TmjHAo",
-   "title": "반석위에세우신교회 금요기도회 (20221014)",
-   "display": "금요기도회",
-   "sermonTitle": "",
-   "preacher": "",
-   "scripture": "",
-   "date": "2022-10-14",
-   "category": "금요기도회",
-   "duration": 4164,
    "live": false
   },
   {
