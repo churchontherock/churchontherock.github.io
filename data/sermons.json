@@ -1,19 +1,32 @@
 {
- "updated": "2026-12-25T20:23:26Z",
+ "updated": "2026-12-27T11:23:15Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 710,
+ "count": 711,
  "items": [
   {
    "id": "x-bRjJYzkog",
-   "title": "반석위에세우신교회 성탄찬양예배 (20261225)",
-   "display": "성탄찬양예배",
+   "title": "반석위에세우신교회 주일2부예배 (20261227)",
+   "display": "주일2부예배",
    "sermonTitle": "",
    "preacher": "",
    "scripture": "",
-   "date": "2026-12-25",
+   "date": "2026-12-27",
    "category": "주일예배",
-   "duration": null,
+   "duration": 4581,
    "live": false
+  },
+  {
+   "id": "-D1r0aVb744",
+   "title": "12월 27일 주일설교 (서대일목사)",
+   "display": "주일설교",
+   "sermonTitle": "믿는 자들에게 따르는 표적",
+   "preacher": "서대일 목사",
+   "scripture": "막16:14-20",
+   "date": "2026-12-27",
+   "category": "주일설교",
+   "duration": 1610,
+   "live": false,
+   "descChecked": true
   },
   {
    "id": "V35LQHXhK24",
