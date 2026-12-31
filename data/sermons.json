@@ -1,8 +1,20 @@
 {
- "updated": "2026-12-29T00:02:57Z",
+ "updated": "2026-12-31T21:10:52Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 711,
+ "count": 712,
  "items": [
+  {
+   "id": "oAmm6HwHb6Y",
+   "title": "반석위에세우신교회 송구영신예배 (20261231)",
+   "display": "송구영신예배",
+   "sermonTitle": "",
+   "preacher": "",
+   "scripture": "",
+   "date": "2026-12-31",
+   "category": "주일예배",
+   "duration": 4264,
+   "live": false
+  },
   {
    "id": "x-bRjJYzkog",
    "title": "반석위에세우신교회 주일2부예배 (20261227)",
