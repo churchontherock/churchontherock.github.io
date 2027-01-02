@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T21:35:31Z",
+ "updated": "2027-01-02T19:49:42Z",
  "channelId": "UC2W5U4KT50FQC6BF-nWEsOg",
- "count": 712,
+ "count": 713,
  "items": [
   {
    "id": "oAmm6HwHb6Y",
@@ -14,6 +14,19 @@
    "category": "주일예배",
    "duration": 4259,
    "live": false
+  },
+  {
+   "id": "6-FT8nx-5tA",
+   "title": "12월 31일 송구영신예배설교 (서대일목사)",
+   "display": "송구영신예배설교",
+   "sermonTitle": "네 기도를 들었고 네 눈물을 보았노라",
+   "preacher": "서대일 목사",
+   "scripture": "사38:1-8",
+   "date": "2026-12-31",
+   "category": "주일설교",
+   "duration": 1426,
+   "live": false,
+   "descChecked": true
   },
   {
    "id": "x-bRjJYzkog",
